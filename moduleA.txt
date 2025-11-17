@@ -1,1 +1,2 @@
 "Initial content of Module A" 
+"New changes in moduleA for testing" 
