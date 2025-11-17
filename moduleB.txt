@@ -1,1 +1,2 @@
 "Initial content of Module B" 
+"Improved content added to moduleB" 
